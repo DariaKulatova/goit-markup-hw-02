@@ -1,40 +1,31 @@
-/* A3/C1: все стили в одном файле, селекторы классов; C2: без !important */
 :root {
     --footer-light: #f4f4fd;
 }
 
-/* Сбросы + база */
+/* База */
 body {
     font-family: "Roboto", sans-serif;
-    /* C5, C6, C7 */
     color: #434455;
-    /* C8 */
     background-color: #ffffff;
-    /* C11 */
     line-height: 1.5;
-    /* базовое, элементы переопределяют по макету (C10) */
 }
 
 ul,
 ol {
     list-style-type: none;
     margin: 0;
-    padding: 0;
 }
 
 a {
     text-decoration: none;
 }
 
-/* Logo */
+/* Лого */
 .logo {
     font-family: "Raleway", sans-serif;
     font-weight: 700;
-    /* B9: Raleway 700 */
     font-size: 18px;
-    /* из гайда */
     line-height: 1.17;
-    /* C10 множитель */
     letter-spacing: 0.03em;
     text-transform: uppercase;
     color: #4d5ae5;
@@ -48,18 +39,15 @@ a {
     color: var(--footer-light);
 }
 
-/* Header / Nav */
+/* Навигация и контакты */
 .nav-link {
     font-weight: 500;
-    /* B9: Roboto 500 подключен */
     font-size: 16px;
     line-height: 1.5;
-    /* C10 множитель */
     letter-spacing: 0.02em;
     color: #2e2f42;
 }
 
-/* C3, C4: активные состояния */
 .nav-link:hover,
 .nav-link:focus,
 .contacts-link:hover,
@@ -69,7 +57,6 @@ a {
 
 .contacts {
     font-style: normal;
-    /* по ТЗ */
 }
 
 .contacts-link {
@@ -82,14 +69,11 @@ a {
 /* Hero */
 .hero-section {
     background-color: #2e2f42;
-    /* C11 */
 }
 
 .hero-title {
     font-size: 56px;
-    /* из гайда */
     line-height: 1.07;
-    /* C10 */
     text-align: center;
     letter-spacing: 0.02em;
     color: #ffffff;
@@ -98,27 +82,23 @@ a {
 .hero-btn {
     background-color: #4d5ae5;
     font-family: "Roboto", sans-serif;
-    /* C7: наследует, но явно можно */
     font-weight: 500;
     font-size: 16px;
     line-height: 1.5;
     letter-spacing: 0.04em;
     color: #ffffff;
     cursor: pointer;
-    /* C13 */
 }
 
 .hero-btn:hover,
 .hero-btn:focus {
     background-color: #404bbf;
-    /* C3 активное состояние */
 }
 
-/* Features */
+/* Заголовки/тексты секций */
 .section-title {
     font-size: 36px;
     line-height: 1.11;
-    /* C10 */
     text-align: center;
     letter-spacing: 0.02em;
     text-transform: capitalize;
@@ -129,7 +109,6 @@ a {
     font-weight: 500;
     font-size: 20px;
     line-height: 1.2;
-    /* C10 */
     letter-spacing: 0.02em;
     color: #2e2f42;
 }
@@ -137,12 +116,11 @@ a {
 .item-text {
     font-size: 16px;
     line-height: 1.5;
-    /* C10 */
     letter-spacing: 0.02em;
     color: #434455;
 }
 
-/* Team */
+/* Цветовые фоны секций */
 .team-section {
     background-color: #f4f4fd;
 }
@@ -151,11 +129,6 @@ a {
     background-color: #ffffff;
 }
 
-/* Portfolio */
-.portfolio-section {}
-
-.portfolio-card {}
-
 /* Footer */
 .page-footer {
     background-color: #2e2f42;
@@ -163,7 +136,6 @@ a {
 
 .footer-text {
     line-height: 1.5;
-    /* C10 */
     color: var(--footer-light);
     letter-spacing: 0.02em;
 }
