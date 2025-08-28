@@ -1,65 +1,169 @@
-
- body{
-    font-family: "Roboto",sans-serif;
-  color: #434455;
-  background-color: #fff;
+/* A3/C1: все стили в одном файле, селекторы классов; C2: без !important */
+:root {
+    --footer-light: #f4f4fd;
 }
-  
-  ul,ol {
-list-style-type: none;
-  }
-  a{
+
+/* Сбросы + база */
+body {
+    font-family: "Roboto", sans-serif;
+    /* C5, C6, C7 */
+    color: #434455;
+    /* C8 */
+    background-color: #ffffff;
+    /* C11 */
+    line-height: 1.5;
+    /* базовое, элементы переопределяют по макету (C10) */
+}
+
+ul,
+ol {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+a {
     text-decoration: none;
-  }
-  .logo{
-    font-family: "Raleway", sans-serif;
-        font-weight: 700;
-        font-size: 18px;
-        line-height: 1.17;
-        letter-spacing: 0.03em;
-        text-transform: uppercase;
-        color: #4d5ae5;
-  }
-  .header-logo .logo-part{
-color: #2e2f42;
-  }
-
-  .header-logo{
-    margin-right: 76px;
-  }
-.footer-logo{
-    margin-bottom: 16px;
 }
 
-        .footer-logo .logo-part {
-            color: #f4f4fd;
-        }
-  .nav-link{
-        font-weight: 500;
-        font-size: 16px;
-        line-height: 1.5;
-        letter-spacing: 0.02em;
-        color: #2e2f42;
-  }
+/* Logo */
+.logo {
+    font-family: "Raleway", sans-serif;
+    font-weight: 700;
+    /* B9: Raleway 700 */
+    font-size: 18px;
+    /* из гайда */
+    line-height: 1.17;
+    /* C10 множитель */
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+    color: #4d5ae5;
+}
 
-  .contacts{
+.header-logo .logo-part {
+    color: #2e2f42;
+}
+
+.footer-logo .logo-part {
+    color: var(--footer-light);
+}
+
+/* Header / Nav */
+.nav-link {
+    font-weight: 500;
+    /* B9: Roboto 500 подключен */
+    font-size: 16px;
+    line-height: 1.5;
+    /* C10 множитель */
+    letter-spacing: 0.02em;
+    color: #2e2f42;
+}
+
+/* C3, C4: активные состояния */
+.nav-link:hover,
+.nav-link:focus,
+.contacts-link:hover,
+.contacts-link:focus {
+    color: #404bbf;
+}
+
+.contacts {
     font-style: normal;
-  }
+    /* по ТЗ */
+}
 
-  .contacts-link{
-        font-size: 16px;
-        line-height: 1.5;
-        letter-spacing: 0.02em;
-        color: #434455;
-  }
+.contacts-link {
+    font-size: 16px;
+    line-height: 1.5;
+    letter-spacing: 0.02em;
+    color: #434455;
+}
 
-  .contacts-link:hover,
-  .contacts-link:focus,
-  .nav-link:hover,
-  .nav-link:focus{
-    color: #404bbf
-  }
-
-  .page-footer{
+/* Hero */
+.hero-section {
     background-color: #2e2f42;
-  }
+    /* C11 */
+}
+
+.hero-title {
+    font-size: 56px;
+    /* из гайда */
+    line-height: 1.07;
+    /* C10 */
+    text-align: center;
+    letter-spacing: 0.02em;
+    color: #ffffff;
+}
+
+.hero-btn {
+    background-color: #4d5ae5;
+    font-family: "Roboto", sans-serif;
+    /* C7: наследует, но явно можно */
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 1.5;
+    letter-spacing: 0.04em;
+    color: #ffffff;
+    cursor: pointer;
+    /* C13 */
+}
+
+.hero-btn:hover,
+.hero-btn:focus {
+    background-color: #404bbf;
+    /* C3 активное состояние */
+}
+
+/* Features */
+.section-title {
+    font-size: 36px;
+    line-height: 1.11;
+    /* C10 */
+    text-align: center;
+    letter-spacing: 0.02em;
+    text-transform: capitalize;
+    color: #2e2f42;
+}
+
+.item-title {
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 1.2;
+    /* C10 */
+    letter-spacing: 0.02em;
+    color: #2e2f42;
+}
+
+.item-text {
+    font-size: 16px;
+    line-height: 1.5;
+    /* C10 */
+    letter-spacing: 0.02em;
+    color: #434455;
+}
+
+/* Team */
+.team-section {
+    background-color: #f4f4fd;
+}
+
+.team-card {
+    background-color: #ffffff;
+}
+
+/* Portfolio */
+.portfolio-section {}
+
+.portfolio-card {}
+
+/* Footer */
+.page-footer {
+    background-color: #2e2f42;
+}
+
+.footer-text {
+    line-height: 1.5;
+    /* C10 */
+    color: var(--footer-light);
+    letter-spacing: 0.02em;
+}
